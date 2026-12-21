@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T07:41:49.462923+00:00",
+  "generatedAt": "2026-12-21T19:49:26.466052+00:00",
   "games": {
     "usa:Powerball": {
       "status": "ok",
-      "updated": "December 15, 2026",
+      "updated": "December 21, 2026",
       "period": "Current 5/69 + 1/26 format: Oct. 7, 2015–Aug. 19, 2026",
       "main": [
         21,
@@ -20,7 +20,7 @@
         "21": 128,
         "61": 127,
         "64": 126,
-        "28": 122,
+        "28": 123,
         "23": 121
       },
       "specialCounts": {
@@ -35,11 +35,11 @@
     },
     "usa:Mega Millions": {
       "status": "ok",
-      "updated": "December 15, 2026",
+      "updated": "December 21, 2026",
       "period": "Current 5/70 + 1/24 format: Apr. 8, 2025–Aug. 21, 2026",
       "main": [
         10,
-        18,
+        17,
         40,
         42,
         49
@@ -48,14 +48,14 @@
         10
       ],
       "mainCounts": {
-        "10": 21,
+        "10": 22,
         "49": 21,
         "40": 20,
         "42": 20,
-        "18": 19
+        "17": 19
       },
       "specialCounts": {
-        "10": 21
+        "10": 22
       },
       "sources": [
         {
@@ -66,7 +66,7 @@
     },
     "korea:Lotto 6/45": {
       "status": "ok",
-      "updated": "2026년 12월 15일",
+      "updated": "2026년 12월 21일",
       "period": "Official cumulative statistics: draws 1–1,238; bonus numbers excluded",
       "localizedPeriod": {
         "ko": "동행복권 공식 누적 통계 · 제1회–제1,238회 · 보너스 번호 제외"
@@ -76,8 +76,8 @@
         13,
         18,
         27,
-        33,
-        34
+        34,
+        45
       ],
       "mainCounts": {
         "34": 188,
@@ -85,7 +85,7 @@
         "27": 184,
         "18": 183,
         "12": 181,
-        "33": 177
+        "45": 178
       },
       "sources": [
         {
@@ -154,23 +154,23 @@
     },
     "uk:Lotto": {
       "status": "ok",
-      "updated": "December 15, 2026",
+      "updated": "December 21, 2026",
       "period": "Past 12 months under the current 6/59 format",
       "main": [
-        10,
         12,
-        21,
-        36,
+        14,
+        26,
         47,
-        50
+        53,
+        57
       ],
       "mainCounts": {
-        "10": 52,
-        "12": 36,
-        "36": 34,
-        "47": 28,
-        "50": 24,
-        "21": 23
+        "12": 40,
+        "47": 29,
+        "14": 26,
+        "57": 22,
+        "26": 20,
+        "53": 20
       },
       "sources": [
         {
