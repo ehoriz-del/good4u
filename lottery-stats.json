@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:49:26.466052+00:00",
+  "generatedAt": "2026-12-28T20:51:43.097641+00:00",
   "games": {
     "usa:Powerball": {
       "status": "ok",
-      "updated": "December 21, 2026",
+      "updated": "December 28, 2026",
       "period": "Current 5/69 + 1/26 format: Oct. 7, 2015–Aug. 19, 2026",
       "main": [
         21,
@@ -19,8 +19,8 @@
       "mainCounts": {
         "21": 128,
         "61": 127,
-        "64": 126,
-        "28": 123,
+        "64": 127,
+        "28": 124,
         "23": 121
       },
       "specialCounts": {
@@ -35,12 +35,12 @@
     },
     "usa:Mega Millions": {
       "status": "ok",
-      "updated": "December 21, 2026",
+      "updated": "December 28, 2026",
       "period": "Current 5/70 + 1/24 format: Apr. 8, 2025–Aug. 21, 2026",
       "main": [
         10,
         17,
-        40,
+        18,
         42,
         49
       ],
@@ -49,10 +49,10 @@
       ],
       "mainCounts": {
         "10": 22,
+        "42": 21,
         "49": 21,
-        "40": 20,
-        "42": 20,
-        "17": 19
+        "17": 20,
+        "18": 20
       },
       "specialCounts": {
         "10": 22
@@ -154,23 +154,23 @@
     },
     "uk:Lotto": {
       "status": "ok",
-      "updated": "December 21, 2026",
+      "updated": "December 28, 2026",
       "period": "Past 12 months under the current 6/59 format",
       "main": [
         12,
         14,
-        26,
-        47,
+        30,
         53,
+        56,
         57
       ],
       "mainCounts": {
-        "12": 40,
-        "47": 29,
-        "14": 26,
-        "57": 22,
-        "26": 20,
-        "53": 20
+        "12": 44,
+        "14": 27,
+        "57": 26,
+        "53": 24,
+        "30": 20,
+        "56": 20
       },
       "sources": [
         {
